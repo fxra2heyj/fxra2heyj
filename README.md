@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=190&section=header&text=JoeeJu&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Building%20small%20tools%20that%20feel%20polished&descAlignY=60&descSize=18" alt="JoeeJu">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=190&section=header&text=JoeeJu&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Building%20small%20tools%20that%20i%20loved&descAlignY=60&descSize=18" alt="JoeeJu">
 
 <a href="https://github.com/fxra2heyj"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=fa2d48&center=true&vCenter=true&width=520&lines=Python+%C2%B7+JavaScript+%C2%B7+Flask;Music+apps+%26+desktop+tools;Pair+programming+with+Claude" alt="typing"></a>
 
