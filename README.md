@@ -16,8 +16,7 @@
 
 ## About
 - Building **MuHae**, a YouTube Music desktop player with synced lyrics, album-colored visuals and live liquid glass.
-- Interested in desktop apps with web UIs, audio, and small automation tools.
-- Based in Indonesia. Writing code with [Claude](https://github.com/claude) as pair programmer.
+- Interested in desktop apps with web UIs, audio, and Social Media tools.
 
 ## Featured project
 <div align="center">
@@ -33,15 +32,6 @@
 ## Streak
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=fxra2heyj&theme=dark&background=0d1117&border=30363d&ring=fa2d48&fire=fa2d48&currStreakLabel=fa2d48&hide_border=false" alt="GitHub streak">
-</div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=fxra2heyj&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies">
-</div>
-
-## Activity
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fxra2heyj&bg_color=0d1117&color=fa2d48&line=fa2d48&point=ffffff&area=true&hide_border=true" alt="Contribution graph">
 </div>
 
 <div align="center">
